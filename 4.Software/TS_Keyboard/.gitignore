@@ -1,0 +1,17 @@
+obj/
+
+.mrs/
+
+.settings/
+
+# .template
+
+*.o
+*.d
+*.elf
+*.hex
+*.lst
+*.map
+
+#*.launch    # 调试启动配置（含用户本地路径）
+#*.wvproj    # WCH 烧录工具工程文件

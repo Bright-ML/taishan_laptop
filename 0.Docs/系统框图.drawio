@@ -1,0 +1,163 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="25.0.2">
+  <diagram name="第 1 页" id="shjC_x2AYsXVG9TaO_Kc">
+    <mxGraphModel dx="1434" dy="836" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" parent="1" target="LwrD6-LJg2jxUMPN7_ZH-5" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="330" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-14" value="5V供电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-6" vertex="1" connectable="0">
+          <mxGeometry x="0.225" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" target="LwrD6-LJg2jxUMPN7_ZH-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="550" />
+            </Array>
+            <mxPoint x="170" y="360" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-1" value="&lt;b&gt;&lt;font color=&quot;#6185cc&quot;&gt;泰山派&lt;br&gt;3M-RK3576&lt;/font&gt;&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="140" y="310" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-5" target="LwrD6-LJg2jxUMPN7_ZH-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-13" value="充放电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-10" vertex="1" connectable="0">
+          <mxGeometry x="0.125" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-5" target="LwrD6-LJg2jxUMPN7_ZH-15" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-17" value="放电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-16" vertex="1" connectable="0">
+          <mxGeometry x="0.2" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-5" target="LwrD6-LJg2jxUMPN7_ZH-18" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-20" value="支持快充" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-19" vertex="1" connectable="0">
+          <mxGeometry x="0.2772" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-5" target="LwrD6-LJg2jxUMPN7_ZH-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="410" />
+              <mxPoint x="340" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-22" value="5V供电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-21" vertex="1" connectable="0">
+          <mxGeometry x="-0.0929" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-5" value="&lt;font color=&quot;#3ac48c&quot;&gt;&lt;b&gt;电源管理&lt;br&gt;SW6208&lt;/b&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-7" target="LwrD6-LJg2jxUMPN7_ZH-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-7" value="&lt;font color=&quot;#3ac48c&quot;&gt;功放&amp;amp;喇叭&lt;br&gt;PAM8403&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="300" y="524" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-9" value="&lt;b&gt;&lt;font color=&quot;#f2952c&quot;&gt;3.7V锂电池&lt;br&gt;10000mAh&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-11" value="&lt;font color=&quot;#f2952c&quot;&gt;2×3W扬声器&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="524" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-15" value="&lt;font color=&quot;#f2952c&quot;&gt;USB反向供电&lt;br&gt;支持快充协议&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-18" value="&lt;font color=&quot;#6185cc&quot;&gt;&lt;b&gt;TypeC充电口&lt;/b&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="500" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=classic;endFill=1;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-35" target="LwrD6-LJg2jxUMPN7_ZH-38" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-28" value="充放电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-27" vertex="1" connectable="0">
+          <mxGeometry x="0.125" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-35" target="LwrD6-LJg2jxUMPN7_ZH-40" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-30" value="放电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-29" vertex="1" connectable="0">
+          <mxGeometry x="0.2" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-35" target="LwrD6-LJg2jxUMPN7_ZH-41" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-32" value="充电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-31" vertex="1" connectable="0">
+          <mxGeometry x="0.2772" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-33" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-35" target="LwrD6-LJg2jxUMPN7_ZH-37" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="410" />
+              <mxPoint x="700" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-34" value="5V供电" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];rounded=1;" parent="LwrD6-LJg2jxUMPN7_ZH-33" vertex="1" connectable="0">
+          <mxGeometry x="-0.0929" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-35" value="&lt;font color=&quot;#3ac48c&quot;&gt;&lt;b&gt;电源管理&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;b style=&quot;color: rgb(58, 196, 140);&quot;&gt;TC4056A.&lt;/b&gt;&lt;font color=&quot;#3ac48c&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="660" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;startFill=1;endArrow=none;endFill=0;" parent="1" source="LwrD6-LJg2jxUMPN7_ZH-37" target="LwrD6-LJg2jxUMPN7_ZH-39" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-37" value="&lt;font color=&quot;#3ac48c&quot;&gt;BLE控制器&lt;br&gt;CH582M&lt;br&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="660" y="524" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-38" value="&lt;b&gt;&lt;font color=&quot;#f2952c&quot;&gt;3.7V锂电池&lt;br&gt;10000mAh&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="860" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-39" value="&lt;font color=&quot;#f2952c&quot;&gt;键芯&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="860" y="524" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-40" value="&lt;font color=&quot;#f2952c&quot;&gt;USB反向供电&lt;br&gt;支持快充协议&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="860" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LwrD6-LJg2jxUMPN7_ZH-41" value="&lt;font color=&quot;#6185cc&quot;&gt;&lt;b&gt;TypeC&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#6185cc&quot;&gt;&lt;b&gt;有线直连/充电&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
+          <mxGeometry x="860" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

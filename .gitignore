@@ -1,0 +1,7 @@
+gitignore/
+.claude/
+
+3.Firmware/Android14_SW6208_08121D/update.img
+3.Firmware/Android14_SW6208_08121D/update-userdebug.img
+3.Firmware/Android14_SW6208_08121D/update-user.img
+3.Firmware/Debian12_SW6208_08121D/update.7z
