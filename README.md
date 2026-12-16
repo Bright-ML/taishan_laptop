@@ -45,6 +45,19 @@
 </div>
 </div>
 
+## 开源地址
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:16px 0">
+<div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;border-top:4px solid #0f172a">
+<h4 style="margin:0 0 8px 0;color:#0f172a;font-size:15px">GitHub</h4>
+<a href="https://github.com/Bright-ML/taishan_laptop/tree/main" style="color:#0066ff;font-size:13.5px;line-height:1.6;text-decoration:none;word-break:break-all">https://github.com/Bright-ML/taishan_laptop/tree/main</a>
+</div>
+<div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;border-top:4px solid #c71d23">
+<h4 style="margin:0 0 8px 0;color:#0f172a;font-size:15px">Gitee</h4>
+<a href="https://gitee.com/liangzili/taishan_laptop/tree/main" style="color:#0066ff;font-size:13.5px;line-height:1.6;text-decoration:none;word-break:break-all">https://gitee.com/liangzili/taishan_laptop/tree/main</a>
+</div>
+</div>
+
 ## 实物展示
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin:16px 0">
@@ -285,7 +298,7 @@
 
 <div style="background:linear-gradient(135deg,#0f172a,#1e3a8a);border-radius:12px;padding:24px;margin:16px 0;color:#fff">
 <p style="margin:0 0 6px 0;color:#94a3b8;font-size:12px;font-family:ui-monospace,monospace;letter-spacing:1px">价格估算</p>
-<h3 style="margin:0 0 12px 0;color:#fff;font-size:22px;font-weight:800">全量复刻（含泰山派 3M 开发板）：<span style="background:linear-gradient(90deg,#00d4ff,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent">￥1295</span></h3>
+<h3 style="margin:0 0 12px 0;color:#fff;font-size:22px;font-weight:800">全量复刻（含泰山派 3M 开发板）：<span style="background:linear-gradient(90deg,#00d4ff,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent">￥1265</span></h3>
 <p style="margin:0;color:#94a3b8;font-size:12.5px;line-height:1.7">部分物料包含起订量 · 不包含运费（运费以各地区为准）· 不包含人工费用（PCB 按手工焊接估算）</p>
 </div>
 
@@ -299,7 +312,7 @@
 <th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">名称</th>
 <th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">型号</th>
 <th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">数量</th>
-<th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">价格</th>
+<th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">参考价格</th>
 <th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">链接</th>
 </tr>
 </thead>
@@ -341,10 +354,10 @@
 </tr>
 <tr style="background:#f8fafc">
 <td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;font-weight:600;color:#0f172a">3D 打印外壳</td>
-<td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;color:#64748b">4 件共 130g 左右</td>
+<td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;color:#64748b">4 件共 300g 左右</td>
 <td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;color:#0f172a;font-weight:600;font-family:ui-monospace,monospace">×1</td>
-<td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;color:#0066ff;font-weight:700;font-family:ui-monospace,monospace">￥20</td>
-<td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;color:#cbd5e1">—</td>
+<td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;color:#0066ff;font-weight:700;font-family:ui-monospace,monospace">￥43.8</td>
+<td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;color:#cbd5e1"><a href="https://item.taobao.com/item.htm?ft=t&id=1107964933105" target="_blank" rel="nofollow" style="color:#0066ff;text-decoration:none;font-weight:600">购买 ↗</a></td>
 </tr>
 <tr style="background:#fff">
 <td style="padding:11px 14px;border-bottom:1px solid #f1f5f9;font-weight:600;color:#0f172a">锂电池</td>
@@ -386,7 +399,7 @@
 <th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">名称</th>
 <th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">型号</th>
 <th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">数量</th>
-<th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">价格</th>
+<th style="padding:12px 14px;text-align:left;background:linear-gradient(90deg,#0f172a,#1e3a8a);color:#fff;font-size:12px;font-weight:700;letter-spacing:0.5px">参考价格</th>
 </tr>
 </thead>
 <tbody>
